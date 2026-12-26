@@ -20,7 +20,7 @@ function repoItem(repo) {
   a.textContent = repo.name;
   h3.append(a);
   const p = document.createElement("p");
-  p.textContent = repo.description || "설명이 아직 없습니다.";
+  p.textContent = repo.description || "";
   const small = document.createElement("small");
   const license = repo.license && repo.license.spdx_id !== "NOASSERTION" ? repo.license.spdx_id : "라이선스 확인 필요";
   small.textContent = [repo.language, license].filter(Boolean).join(", ");
